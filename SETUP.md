@@ -6,7 +6,7 @@ Ce guide explique comment configurer le projet sur votre ordinateur si vous n'av
 
 Avant de commencer, assurez-vous d'avoir installé sur votre ordinateur :
 
-- **Node.js** (version 14+) : [Télécharger ici](https://nodejs.org/)
+- **Node.js** (version 22.12+) : [Télécharger ici](https://nodejs.org/)
 - **npm** (inclus avec Node.js)
 - **Git** : [Télécharger ici](https://git-scm.com/)
 

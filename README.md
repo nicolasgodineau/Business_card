@@ -32,7 +32,7 @@ Welcome to my virtual business card! This digital portfolio consolidates all the
 
 ### Prerequisites
 
-- Node.js 14+
+- Node.js 22.12+
 - npm or yarn
 
 ### Installation
@@ -144,7 +144,7 @@ Bienvenue sur ma carte de visite virtuelle ! Cette carte numérique regroupe tou
 
 ### Prérequis
 
-- Node.js 14+
+- Node.js 22.12+
 - npm ou yarn
 
 ### Installation

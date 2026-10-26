@@ -4,10 +4,9 @@ Welcome to my virtual business card! This digital portfolio consolidates all the
 
 ## ✨ Features
 
-- 🌐 **Multi-language Support**: English & French (i18next)
+- 🌐 **Multi-language Support**: English & French
 - 🎨 **Modern Design**: Built with Material-UI for a polished look
 - 📱 **Responsive**: Works perfectly on mobile and desktop
-- 💬 **Contact Form**: Easy way to reach out
 - 🔗 **Social Links**: LinkedIn, GitHub, Instagram, and portfolio
 - ⚡ **Performance**: Optimized production build
 
@@ -15,8 +14,7 @@ Welcome to my virtual business card! This digital portfolio consolidates all the
 
 - **React 18** - Modern UI library
 - **Material-UI (MUI)** - Component framework
-- **i18next** - Multi-language support
-- **React Hook Form** - Form management
+- **Vite** - Build tool & dev server
 - **Emotion** - CSS-in-JS styling
 
 ## 🔗 Links
@@ -67,8 +65,7 @@ npm run build-and-zip
 src/
 ├── components/
 │   ├── Dropdown.jsx       # Instagram dropdown menu
-│   ├── LanguageSelect.jsx # Language switcher
-│   └── ModalContact.jsx   # Contact form modal
+│   └── LanguageSelect.jsx # Language switcher
 ├── lang/
 │   ├── en.json           # English translations
 │   └── fr.json           # French translations
@@ -83,7 +80,6 @@ src/
 
 - `npm start` - Run development server
 - `npm build` - Create production build
-- `npm test` - Run tests
 - `npm run build-and-zip` - Build and compress for deployment
 
 ## 📖 Setup & Deployment Guide
@@ -119,7 +115,6 @@ Bienvenue sur ma carte de visite virtuelle ! Cette carte numérique regroupe tou
 - 🌐 **Support Multi-langue** : Anglais & Français
 - 🎨 **Design Moderne** : Material-UI
 - 📱 **Responsive** : Mobile et bureau
-- 💬 **Formulaire de Contact** : Communication facile
 - 🔗 **Liens Sociaux** : LinkedIn, GitHub, Instagram, portfolio
 - ⚡ **Performance** : Build optimisé
 
@@ -127,8 +122,7 @@ Bienvenue sur ma carte de visite virtuelle ! Cette carte numérique regroupe tou
 
 - **React 18** - Bibliothèque UI
 - **Material-UI (MUI)** - Composants
-- **i18next** - Gestion des langues
-- **React Hook Form** - Gestion formulaire
+- **Vite** - Outil de build et serveur de dev
 - **Emotion** - Styling CSS-in-JS
 
 ## 🔗 Liens
@@ -179,8 +173,7 @@ npm run build-and-zip
 src/
 ├── components/
 │   ├── Dropdown.jsx       # Menu déroulant Instagram
-│   ├── LanguageSelect.jsx # Sélecteur de langue
-│   └── ModalContact.jsx   # Formulaire de contact
+│   └── LanguageSelect.jsx # Sélecteur de langue
 ├── lang/
 │   ├── en.json           # Traductions anglaises
 │   └── fr.json           # Traductions françaises
@@ -195,7 +188,6 @@ src/
 
 - `npm start` - Lancer le serveur de développement
 - `npm build` - Créer une build production
-- `npm test` - Lancer les tests
 - `npm run build-and-zip` - Build et compression
 
 ## 📖 Guide de Configuration

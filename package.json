@@ -8,28 +8,17 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "test": "vitest run --passWithNoTests",
     "build-and-zip": "npm run build && cd build && zip -r ../build.zip * && cd .."
   },
   "dependencies": {
     "@emotion/react": "^11.13.0",
     "@emotion/styled": "^11.13.0",
     "@mui/material": "^5.16.4",
-    "@testing-library/jest-dom": "^5.17.0",
-    "@testing-library/react": "^13.4.0",
-    "@testing-library/user-event": "^13.5.0",
     "react": "^18.3.1",
-    "react-dom": "^18.3.1",
-    "react-dom-confetti": "^0.2.0",
-    "react-hook-form": "^7.52.1",
-    "react-i18next": "^12.3.1",
-    "tippy.js": "^6.3.7",
-    "web-vitals": "^2.1.4"
+    "react-dom": "^18.3.1"
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^6.1.2",
-    "jsdom": "^29.1.1",
-    "vite": "^8.3.4",
-    "vitest": "^5.0.3"
+    "vite": "^8.3.4"
   }
 }

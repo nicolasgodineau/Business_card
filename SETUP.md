@@ -52,7 +52,7 @@ Une fois dans le dossier du projet, installez toutes les dépendances :
 npm install
 ```
 
-Cette commande télécharge et installe tous les packages nécessaires (React, Material-UI, i18next, etc.).
+Cette commande télécharge et installe tous les packages nécessaires (React, Material-UI, Vite, etc.).
 
 ## 🏃 Lancer le Projet en Mode Développement
 

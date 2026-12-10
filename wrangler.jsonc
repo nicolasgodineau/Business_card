@@ -1,0 +1,11 @@
+{
+  // Déploiement Cloudflare Workers (Static Assets)
+  // Build : npm run build  →  dossier ./build
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "business-card",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./build",
+    "not_found_handling": "single-page-application"
+  }
+}

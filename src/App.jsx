@@ -227,7 +227,7 @@ export default function App() {
                                         display: "flex",
                                         gap: 3,
                                         minWidth: 300,
-                                        padding: 1,
+                                        padding: "4px 8px",
                                     }}
                                 >
                                     <TextField
@@ -239,10 +239,8 @@ export default function App() {
                                         helperText={errors.name}
                                         disabled={status === "sending"}
                                         fullWidth
-                                        size={
-                                            isMobileScreen ? "small" : "medium"
-                                        }
-                                        margin="normal"
+                                        size="small"
+                                        margin="dense"
                                         variant="outlined"
                                     />
                                     <TextField
@@ -255,10 +253,8 @@ export default function App() {
                                         helperText={errors.email}
                                         disabled={status === "sending"}
                                         fullWidth
-                                        size={
-                                            isMobileScreen ? "small" : "medium"
-                                        }
-                                        margin="normal"
+                                        size="small"
+                                        margin="dense"
                                         variant="outlined"
                                     />
                                 </Box>
@@ -267,7 +263,7 @@ export default function App() {
                                         display: "flex",
                                         gap: 3,
                                         minWidth: 300,
-                                        padding: 1,
+                                        padding: "4px 8px",
                                     }}
                                 >
                                     <TextField
@@ -279,13 +275,10 @@ export default function App() {
                                         helperText={errors.text}
                                         disabled={status === "sending"}
                                         multiline
-                                        rows={2}
+                                        rows={3}
                                         fullWidth
-                                        color="input"
-                                        size={
-                                            isMobileScreen ? "small" : "medium"
-                                        }
-                                        margin="normal"
+                                        size="small"
+                                        margin="dense"
                                         variant="outlined"
                                     />
                                 </Box>
@@ -313,7 +306,7 @@ export default function App() {
                                         justifyContent: "center",
                                         gap: 3,
                                         minWidth: 300,
-                                        padding: 1,
+                                        padding: "4px 8px",
                                     }}
                                 >
                                     <Button

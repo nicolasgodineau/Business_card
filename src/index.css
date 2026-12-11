@@ -39,6 +39,10 @@ label.MuiFormLabel-root {
     font-weight: 400;
 }
 
+.MuiOutlinedInput-root.Mui-focused fieldset.MuiOutlinedInput-notchedOutline {
+    border-color: rgba(0, 0, 0, 0.87);
+}
+
 label.MuiFormLabel-root.Mui-focused {
     color: rgba(0, 0, 0, 0.87);
 }

@@ -3,5 +3,16 @@
     "job": "Développeur Web & Photographe",
     "city": "Montréal - Canada",
     "contact": "Ecrivez-moi",
-    "send": "Envoyer"
+    "send": "Envoyer",
+    "nameLabel": "Nom",
+    "emailLabel": "Email",
+    "messageLabel": "Message",
+    "cancel": "Annuler",
+    "sending": "Envoi…",
+    "errorRequired": "Champ requis",
+    "errorEmail": "Adresse email invalide",
+    "sendSuccess": "Merci ! Votre message a bien été envoyé.",
+    "sendError": "L'envoi a échoué, veuillez réessayer.",
+    "website": "Site web",
+    "cv": "CV web"
 }

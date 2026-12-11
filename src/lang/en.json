@@ -2,6 +2,17 @@
     "name": "Nicolas Godineau",
     "job": "Web developer & Photographer",
     "city": "Montreal - Canada",
-    "contact": "Speack with me",
-    "send": "Send"
+    "contact": "Get in touch",
+    "send": "Send",
+    "nameLabel": "Name",
+    "emailLabel": "Email",
+    "messageLabel": "Message",
+    "cancel": "Cancel",
+    "sending": "Sending…",
+    "errorRequired": "Required",
+    "errorEmail": "Invalid email address",
+    "sendSuccess": "Thanks! Your message has been sent.",
+    "sendError": "Sending failed, please try again.",
+    "website": "Website",
+    "cv": "Web CV"
 }

@@ -5,13 +5,12 @@ import theme from "../theme.js";
 import FR from "../img/Icons/FR.png";
 import EN from "../img/Icons/EN.png";
 
-export default function LanguageSelect({ onChangeLanguage }) {
-    const [selectedLanguage, setSelectedLanguage] = useState("en"); // Pour l'affichage du drapeau en fonction de la langue
+export default function LanguageSelect({ language, onChangeLanguage }) {
+    const selectedLanguage = language; // Pour l'affichage du drapeau en fonction de la langue
     const [anchorEl, setAnchorEl] = useState(null);
 
     const handleChangeLanguage = (language) => {
-        onChangeLanguage(language); // Pour le changement de langue
-        setSelectedLanguage(language); // Pour le changement de drapeau
+        onChangeLanguage(language); // Pour le changement de langue (et de drapeau)
         handleClose();
     };
 
